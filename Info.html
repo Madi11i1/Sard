@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سَرد | المعلومات الشخصية</title>
+
+<style>
+/* ===== عام ===== */
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+    color:#222;
+}
+
+/* ===== الهيدر ===== */
+.header {
+    background:#332e24;
+    padding:14px 0;
+}
+
+.container {
+    max-width:1100px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 20px;
+}
+
+.logo {
+    display:flex;
+    align-items:center;
+    gap:8px; /* مسافة بين الصورة والنص */
+}
+
+.logo img {
+    height:50px; /* نفس حجم النص */
+}
+
+.logo span {
+    font-size:24px;
+    font-weight:700;
+    color:#fff;
+}
+
+nav a {
+    color:#ccc;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:15px;
+}
+
+nav a:hover {
+    color:#fff;
+}
+
+/* ===== المحتوى ===== */
+.main {
+    max-width:700px;
+    margin:80px auto;
+    padding:0 20px;
+    text-align:center;
+    background:#fff;
+    padding:40px 20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.main h2 {
+    font-size:28px;
+    margin-bottom:20px;
+    color:#4a90e2;
+}
+
+.main p {
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+}
+
+/* ===== الجوال ===== */
+@media (max-width:600px){
+    .container {
+        flex-direction:column;
+        gap:10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+          <div class="logo">
+
+            <img src="4.png" alt="سرد">
+           <span> سَرد </span>
+        </div>
+        <nav>
+              <a href="Info.html">المعلومات الشخصية</a>
+            <a href="salla.html">السلة</a>
+            <a href="books.html">الكتب</a>
+            <a href="index.html">الرئيسية</a>
+        </nav>
+    </div>
+</header>
+
+<div class="main">
+    <h2>المعلومات الشخصية</h2>
+    <p>
+        ⚠️ لا يتم عرض معلومات شخصية الآن.<br>
+        هذه صفحة تجريبية فقط.
+    </p>
+</div>
+
+</body>
+</html>

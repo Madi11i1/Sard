@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سَرد | الكتب</title>
+
+<style>
+/* ====== عام ====== */
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+    color:#222;
+}
+
+/* ====== الهيدر ====== */
+.header {
+    background:#332e24;
+    padding:14px 0;
+}
+
+.container {
+    max-width:1100px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 20px;
+}
+
+.logo {
+    display:flex;
+    align-items:center;
+    gap:8px; /* مسافة بين الصورة والنص */
+}
+
+.logo img {
+    height:50px; /* نفس حجم النص */
+}
+
+.logo span {
+    font-size:24px;
+    font-weight:700;
+    color:#fff;
+}
+
+nav a {
+    color:#ccc;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:15px;
+}
+
+nav a:hover {
+    color:#fff;
+}
+
+/* ====== العنوان ====== */
+.page-title {
+    text-align:center;
+    margin:40px 0 10px;
+    font-size:26px;
+}
+
+/* ====== الكتب ====== */
+.books {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:20px;
+}
+
+.book {
+    background:#fff;
+    width:200px;
+    border-radius:8px;
+    padding:15px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+    text-align:center;
+}
+
+.book img {
+    width:100%;
+    border-radius:6px;
+}
+
+.book h3 {
+    margin:10px 0 5px;
+    font-size:18px;
+}
+
+.book p {
+    margin:5px 0 10px;
+    font-weight:bold;
+}
+
+.book button {
+    background:#111;
+    color:#fff;
+    border:none;
+    padding:8px 16px;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.book button:hover {
+    background:#333;
+}
+
+/* ====== الجوال ====== */
+@media (max-width:600px){
+    .container {
+        flex-direction:column;
+        gap:10px;
+    }
+
+    nav a {
+        margin-left:15px;
+    }
+.books {
+        display: grid; /* شبكة على الجوال فقط */
+        grid-template-columns: repeat(3, 1fr); /* كتابين في الصف */
+        gap: 40px; /* المسافة بين الكتب */
+    }
+
+    .book {
+        width: 100%; /* كل عنصر يشغل خلية الشبكة بالكامل */
+    } }
+</style>
+</head>
+
+<body>
+
+<!-- ====== Header ====== -->
+<header class="header">
+    <div class="container">
+        <div class="logo">
+
+            <img src="4.png" alt="سرد">
+           <span> سَرد </span>
+        </div>
+        <nav>
+             <a href="Info.html">المعلومات الشخصية</a>
+            <a href="salla.html">السلة</a>
+            <a href="books.html">الكتب</a>
+            <a href="index.html">الرئيسية</a>
+        </nav>
+    </div>
+</header>
+
+<h2 class="page-title">📚 الكتب المتوفرة</h2>
+
+<!-- ====== الكتب ====== -->
+<div class="books">
+
+    <div class="book">
+        <img src="1.jpeg" alt="كتاب 1">
+        <h3>رواية 1984 </h3>
+        <p>25 ريال</p>
+        <button onclick="addToCart('رواية 1984',25,'1.jpeg')">+</button>
+    </div>
+
+    <div class="book">
+        <img src="2.jpeg" alt="كتاب 2">
+        <h3>حضارة العرب </h3>
+        <p>30 ريال</p>
+        <button onclick="addToCart(' حضارة العرب',30,'2.jpeg')">+</button>
+    </div>
+
+    <div class="book">
+        <img src="3.jpeg" alt="كتاب 3">
+        <h3>الجريمة والعقاب </h3>
+        <p>20 ريال</p>
+        <button onclick="addToCart(' الجريمة والعقاب',20,'3.jpeg')">+</button>
+    </div>
+
+</div>
+
+<!-- ====== JavaScript ====== -->
+<script>
+function addToCart(title, price, img) {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    cart.push({ title, price, img });
+    localStorage.setItem("cart", JSON.stringify(cart));
+    alert("تمت إضافة الكتاب إلى السلة ✅");
+}
+</script>
+
+</body>
+</html>
